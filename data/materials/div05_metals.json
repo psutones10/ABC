@@ -1,0 +1,77 @@
+{
+  "division": "05",
+  "name": "Metals",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "steel_w8x31",
+      "description": "Structural steel beam, W8x31",
+      "unit": "lf",
+      "unit_cost": 42.00,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "steel_w10x49",
+      "description": "Structural steel beam, W10x49",
+      "unit": "lf",
+      "unit_cost": 65.00,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "steel_w12x26",
+      "description": "Structural steel beam, W12x26",
+      "unit": "lf",
+      "unit_cost": 36.00,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "hss_4x4",
+      "description": "HSS tube steel, 4\" x 4\" x 1/4\"",
+      "unit": "lf",
+      "unit_cost": 18.50,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "angle_3x3",
+      "description": "Steel angle, 3\" x 3\" x 1/4\"",
+      "unit": "lf",
+      "unit_cost": 6.75,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "steel_column_w8x31",
+      "description": "Steel column, W8x31",
+      "unit": "lf",
+      "unit_cost": 48.00,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "metal_deck_15b",
+      "description": "Metal deck, 1.5\" type B, 20 ga",
+      "unit": "sf",
+      "unit_cost": 3.80,
+      "waste_factor": 0.04
+    },
+    {
+      "id": "bar_joist_18k3",
+      "description": "Open web steel joist, 18K3",
+      "unit": "lf",
+      "unit_cost": 12.50,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "steel_stair_prefab",
+      "description": "Prefab steel stair, 3'-6\" wide",
+      "unit": "flight",
+      "unit_cost": 3200.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "handrail_pipe",
+      "description": "Pipe handrail, 1.5\" diameter, steel",
+      "unit": "lf",
+      "unit_cost": 28.00,
+      "waste_factor": 0.03
+    }
+  ]
+}

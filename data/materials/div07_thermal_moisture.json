@@ -1,0 +1,91 @@
+{
+  "division": "07",
+  "name": "Thermal & Moisture Protection",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "batt_r19",
+      "description": "Fiberglass batt insulation, R-19, 6-1/4\"",
+      "unit": "sf",
+      "unit_cost": 0.85,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "batt_r30",
+      "description": "Fiberglass batt insulation, R-30, 9-1/2\"",
+      "unit": "sf",
+      "unit_cost": 1.25,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "rigid_xps_2",
+      "description": "XPS rigid insulation, 2\", R-10",
+      "unit": "sf",
+      "unit_cost": 1.65,
+      "waste_factor": 0.06
+    },
+    {
+      "id": "spray_foam_closed",
+      "description": "Spray foam insulation, closed cell, 2\"",
+      "unit": "sf",
+      "unit_cost": 3.50,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "shingle_arch_30yr",
+      "description": "Architectural asphalt shingle, 30-year",
+      "unit": "sq",
+      "unit_cost": 125.00,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "underlayment_synthetic",
+      "description": "Synthetic roof underlayment",
+      "unit": "sq",
+      "unit_cost": 18.00,
+      "waste_factor": 0.06
+    },
+    {
+      "id": "tpo_60mil",
+      "description": "TPO membrane, 60 mil, white",
+      "unit": "sf",
+      "unit_cost": 1.85,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "epdm_45mil",
+      "description": "EPDM membrane, 45 mil",
+      "unit": "sf",
+      "unit_cost": 1.45,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "housewrap",
+      "description": "House wrap, standard",
+      "unit": "sf",
+      "unit_cost": 0.18,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "flashing_aluminum",
+      "description": "Aluminum flashing, .019\"",
+      "unit": "sf",
+      "unit_cost": 2.25,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "sealant_silicone",
+      "description": "Silicone sealant, exterior grade",
+      "unit": "tube",
+      "unit_cost": 8.50,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "ice_water_shield",
+      "description": "Ice and water shield membrane",
+      "unit": "sq",
+      "unit_cost": 65.00,
+      "waste_factor": 0.06
+    }
+  ]
+}

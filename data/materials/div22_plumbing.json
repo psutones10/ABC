@@ -1,0 +1,77 @@
+{
+  "division": "22",
+  "name": "Plumbing",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "copper_pipe_three_quarter",
+      "description": "Copper pipe, 3/4\", Type L",
+      "unit": "lf",
+      "unit_cost": 5.50,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "copper_pipe_1",
+      "description": "Copper pipe, 1\", Type L",
+      "unit": "lf",
+      "unit_cost": 8.25,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "pvc_pipe_4_sch40",
+      "description": "PVC pipe, 4\", Schedule 40 DWV",
+      "unit": "lf",
+      "unit_cost": 4.75,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "pvc_pipe_2_sch40",
+      "description": "PVC pipe, 2\", Schedule 40 DWV",
+      "unit": "lf",
+      "unit_cost": 2.50,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "pex_pipe_half",
+      "description": "PEX pipe, 1/2\"",
+      "unit": "lf",
+      "unit_cost": 1.25,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "water_heater_50gal",
+      "description": "Water heater, gas, 50 gallon",
+      "unit": "ea",
+      "unit_cost": 1200.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "toilet_standard",
+      "description": "Toilet, floor-mounted, standard",
+      "unit": "ea",
+      "unit_cost": 350.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "lavatory_drop_in",
+      "description": "Lavatory, drop-in, white",
+      "unit": "ea",
+      "unit_cost": 185.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "kitchen_sink_ss",
+      "description": "Kitchen sink, stainless steel, double bowl",
+      "unit": "ea",
+      "unit_cost": 275.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "faucet_lavatory",
+      "description": "Lavatory faucet, single-handle, chrome",
+      "unit": "ea",
+      "unit_cost": 120.00,
+      "waste_factor": 0.0
+    }
+  ]
+}

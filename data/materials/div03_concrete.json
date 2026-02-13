@@ -1,0 +1,105 @@
+{
+  "division": "03",
+  "name": "Concrete",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "concrete_3000psi",
+      "description": "Ready-mix concrete, 3000 PSI",
+      "unit": "cy",
+      "unit_cost": 165.00,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "concrete_4000psi",
+      "description": "Ready-mix concrete, 4000 PSI",
+      "unit": "cy",
+      "unit_cost": 180.00,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "concrete_5000psi",
+      "description": "Ready-mix concrete, 5000 PSI",
+      "unit": "cy",
+      "unit_cost": 200.00,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "rebar_3",
+      "description": "Rebar, #3, Grade 60",
+      "unit": "ton",
+      "unit_cost": 1100.00,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "rebar_4",
+      "description": "Rebar, #4, Grade 60",
+      "unit": "ton",
+      "unit_cost": 1050.00,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "rebar_5",
+      "description": "Rebar, #5, Grade 60",
+      "unit": "ton",
+      "unit_cost": 1020.00,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "wwf_6x6",
+      "description": "Welded wire fabric, 6x6-W1.4xW1.4",
+      "unit": "sf",
+      "unit_cost": 0.35,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "formwork_wall",
+      "description": "Wall formwork, plywood, 4 uses",
+      "unit": "sfca",
+      "unit_cost": 5.50,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "formwork_slab",
+      "description": "Slab formwork, plywood, 4 uses",
+      "unit": "sfca",
+      "unit_cost": 4.75,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "formwork_footing",
+      "description": "Footing formwork, plywood, 4 uses",
+      "unit": "sfca",
+      "unit_cost": 4.25,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "anchor_bolt_half",
+      "description": "Anchor bolt, 1/2\" x 10\"",
+      "unit": "ea",
+      "unit_cost": 3.25,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "expansion_joint",
+      "description": "Expansion joint filler, 1/2\" x 4\"",
+      "unit": "lf",
+      "unit_cost": 1.85,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "curing_compound",
+      "description": "Curing compound, spray-on",
+      "unit": "gal",
+      "unit_cost": 22.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "vapor_barrier_10mil",
+      "description": "Vapor barrier, 10 mil poly",
+      "unit": "sf",
+      "unit_cost": 0.12,
+      "waste_factor": 0.10
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "division": "26",
+  "name": "Electrical",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "conduit_emt_three_quarter",
+      "description": "EMT conduit, 3/4\"",
+      "unit": "lf",
+      "unit_cost": 2.25,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "conduit_emt_1",
+      "description": "EMT conduit, 1\"",
+      "unit": "lf",
+      "unit_cost": 3.50,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "wire_12_thhn",
+      "description": "Wire, #12 THHN, copper",
+      "unit": "lf",
+      "unit_cost": 0.35,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "wire_10_thhn",
+      "description": "Wire, #10 THHN, copper",
+      "unit": "lf",
+      "unit_cost": 0.55,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "panel_200a",
+      "description": "Electrical panel, 200A, 42-circuit",
+      "unit": "ea",
+      "unit_cost": 850.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "breaker_20a_1p",
+      "description": "Circuit breaker, 20A, single-pole",
+      "unit": "ea",
+      "unit_cost": 12.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "receptacle_duplex_20a",
+      "description": "Duplex receptacle, 20A, spec grade",
+      "unit": "ea",
+      "unit_cost": 4.50,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "switch_single_pole",
+      "description": "Light switch, single-pole, spec grade",
+      "unit": "ea",
+      "unit_cost": 3.75,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "led_troffer_2x4",
+      "description": "LED troffer, 2'x4', 40W",
+      "unit": "ea",
+      "unit_cost": 85.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "junction_box_4sq",
+      "description": "Junction box, 4\" square",
+      "unit": "ea",
+      "unit_cost": 2.85,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "mc_cable_12_2",
+      "description": "MC cable, 12/2",
+      "unit": "lf",
+      "unit_cost": 1.65,
+      "waste_factor": 0.06
+    },
+    {
+      "id": "transformer_75kva",
+      "description": "Transformer, dry-type, 75 kVA",
+      "unit": "ea",
+      "unit_cost": 5200.00,
+      "waste_factor": 0.0
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "division": "06",
+  "name": "Wood, Plastics, Composites",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "lumber_2x4_8",
+      "description": "Lumber, 2x4, 8', #2 SPF",
+      "unit": "ea",
+      "unit_cost": 4.50,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "lumber_2x6_8",
+      "description": "Lumber, 2x6, 8', #2 SPF",
+      "unit": "ea",
+      "unit_cost": 7.25,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "lumber_2x8_12",
+      "description": "Lumber, 2x8, 12', #2 SPF",
+      "unit": "ea",
+      "unit_cost": 14.00,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "lumber_2x10_12",
+      "description": "Lumber, 2x10, 12', #2 SPF",
+      "unit": "ea",
+      "unit_cost": 18.50,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "lumber_2x12_12",
+      "description": "Lumber, 2x12, 12', #2 SPF",
+      "unit": "ea",
+      "unit_cost": 24.00,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "plywood_cdx_half",
+      "description": "Plywood, CDX, 1/2\", 4x8",
+      "unit": "sheet",
+      "unit_cost": 32.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "plywood_cdx_three_quarter",
+      "description": "Plywood, CDX, 3/4\", 4x8",
+      "unit": "sheet",
+      "unit_cost": 48.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "osb_half",
+      "description": "OSB sheathing, 1/2\", 4x8",
+      "unit": "sheet",
+      "unit_cost": 26.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "lvl_beam_1_75x9_5",
+      "description": "LVL beam, 1-3/4\" x 9-1/2\"",
+      "unit": "lf",
+      "unit_cost": 8.50,
+      "waste_factor": 0.04
+    },
+    {
+      "id": "tji_joist_11_7_8",
+      "description": "TJI joist, 11-7/8\", 16\" o.c.",
+      "unit": "lf",
+      "unit_cost": 5.25,
+      "waste_factor": 0.04
+    },
+    {
+      "id": "treated_4x4_8",
+      "description": "Pressure-treated, 4x4, 8'",
+      "unit": "ea",
+      "unit_cost": 14.50,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "composite_deck_board",
+      "description": "Composite deck board, 5/4 x 6, 16'",
+      "unit": "lf",
+      "unit_cost": 4.25,
+      "waste_factor": 0.08
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "division": "32",
+  "name": "Exterior Improvements",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "asphalt_paving",
+      "description": "Asphalt paving, 2\" wearing course",
+      "unit": "sy",
+      "unit_cost": 12.00,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "asphalt_base",
+      "description": "Asphalt paving, 3\" base course",
+      "unit": "sy",
+      "unit_cost": 16.00,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "concrete_sidewalk_4",
+      "description": "Concrete sidewalk, 4\" thick",
+      "unit": "sf",
+      "unit_cost": 8.50,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "concrete_curb_gutter",
+      "description": "Concrete curb and gutter, 6\"x18\"",
+      "unit": "lf",
+      "unit_cost": 28.00,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "chain_link_fence_6",
+      "description": "Chain link fence, 6' high, galvanized",
+      "unit": "lf",
+      "unit_cost": 22.00,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "sod",
+      "description": "Sod, bluegrass blend",
+      "unit": "sf",
+      "unit_cost": 0.65,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "seed_hydro",
+      "description": "Hydroseed, standard mix",
+      "unit": "sf",
+      "unit_cost": 0.15,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "pavers_concrete",
+      "description": "Concrete pavers, interlocking, standard",
+      "unit": "sf",
+      "unit_cost": 5.50,
+      "waste_factor": 0.06
+    }
+  ]
+}

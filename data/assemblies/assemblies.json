@@ -1,0 +1,94 @@
+{
+  "updated": "2026-01-01",
+  "note": "Pre-built assemblies combining materials, labor, and equipment for common construction tasks. Costs are per unit installed.",
+  "assemblies": [
+    {
+      "id": "slab_on_grade_4",
+      "description": "Concrete slab on grade, 4\" thick, w/ vapor barrier, WWF, broom finish",
+      "unit": "sf",
+      "material_cost": 3.25,
+      "labor_cost": 4.50,
+      "equipment_cost": 0.75,
+      "total_cost": 8.50,
+      "components": [
+        {"item": "concrete_3000psi", "note": "4\" thick"},
+        {"item": "vapor_barrier_10mil", "note": "below slab"},
+        {"item": "wwf_6x6", "note": "reinforcement"},
+        {"item": "gravel_base", "note": "4\" base course"}
+      ]
+    },
+    {
+      "id": "cmu_wall_8",
+      "description": "CMU wall, 8\", grouted and reinforced, #5 rebar @ 48\" o.c.",
+      "unit": "sf",
+      "material_cost": 6.50,
+      "labor_cost": 9.75,
+      "equipment_cost": 0.50,
+      "total_cost": 16.75,
+      "components": [
+        {"item": "cmu_8", "note": "8\" block"},
+        {"item": "mortar_type_s", "note": "mortar joints"},
+        {"item": "rebar_5", "note": "#5 @ 48\" o.c."},
+        {"item": "grout_fine", "note": "grouted cells"}
+      ]
+    },
+    {
+      "id": "framed_wall_interior",
+      "description": "Interior framed wall, 3-5/8\" metal studs, 16\" o.c., GWB both sides, taped and finished",
+      "unit": "sf",
+      "material_cost": 4.25,
+      "labor_cost": 6.80,
+      "equipment_cost": 0.20,
+      "total_cost": 11.25,
+      "components": [
+        {"item": "metal_stud_3_5_8", "note": "16\" o.c."},
+        {"item": "metal_track_3_5_8", "note": "top and bottom"},
+        {"item": "gypsum_half", "note": "both sides"},
+        {"item": "joint_compound", "note": "tape and finish"}
+      ]
+    },
+    {
+      "id": "roofing_asphalt_shingle",
+      "description": "Asphalt shingle roof system, architectural, 30-year, with underlayment and ice shield at eaves",
+      "unit": "sq",
+      "material_cost": 210.00,
+      "labor_cost": 185.00,
+      "equipment_cost": 25.00,
+      "total_cost": 420.00,
+      "components": [
+        {"item": "shingle_arch_30yr", "note": "field shingles"},
+        {"item": "underlayment_synthetic", "note": "full coverage"},
+        {"item": "ice_water_shield", "note": "eaves, valleys"}
+      ]
+    },
+    {
+      "id": "asphalt_parking_lot",
+      "description": "Asphalt parking lot, 3\" base + 2\" wearing course, on 6\" gravel base",
+      "unit": "sy",
+      "material_cost": 18.50,
+      "labor_cost": 12.00,
+      "equipment_cost": 8.00,
+      "total_cost": 38.50,
+      "components": [
+        {"item": "asphalt_base", "note": "3\" base course"},
+        {"item": "asphalt_paving", "note": "2\" wearing course"},
+        {"item": "gravel_base", "note": "6\" base"}
+      ]
+    },
+    {
+      "id": "commercial_toilet_room",
+      "description": "Standard commercial toilet room rough-in (one toilet, one lavatory, piping)",
+      "unit": "ea",
+      "material_cost": 1250.00,
+      "labor_cost": 1800.00,
+      "equipment_cost": 0.00,
+      "total_cost": 3050.00,
+      "components": [
+        {"item": "toilet_standard", "note": "floor-mounted"},
+        {"item": "lavatory_drop_in", "note": "with faucet"},
+        {"item": "copper_pipe_three_quarter", "note": "supply piping"},
+        {"item": "pvc_pipe_4_sch40", "note": "waste piping"}
+      ]
+    }
+  ]
+}

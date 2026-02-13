@@ -1,0 +1,139 @@
+{
+  "updated": "2026-01-01",
+  "note": "Base hourly rates include wages only. Add burden_factor for total loaded rate (taxes, insurance, benefits).",
+  "burden_factor": 1.35,
+  "trades": [
+    {
+      "id": "laborer",
+      "description": "General laborer",
+      "hourly_rate": 28.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "laborer_skilled",
+      "description": "Skilled laborer",
+      "hourly_rate": 32.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "carpenter",
+      "description": "Carpenter, journeyman",
+      "hourly_rate": 42.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "carpenter_foreman",
+      "description": "Carpenter foreman",
+      "hourly_rate": 48.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "electrician",
+      "description": "Electrician, journeyman",
+      "hourly_rate": 52.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "electrician_apprentice",
+      "description": "Electrician, apprentice",
+      "hourly_rate": 32.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "plumber",
+      "description": "Plumber, journeyman",
+      "hourly_rate": 50.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "plumber_apprentice",
+      "description": "Plumber, apprentice",
+      "hourly_rate": 30.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "hvac_mechanic",
+      "description": "HVAC mechanic, journeyman",
+      "hourly_rate": 48.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "ironworker",
+      "description": "Ironworker, structural",
+      "hourly_rate": 50.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "mason",
+      "description": "Mason, journeyman",
+      "hourly_rate": 45.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "painter",
+      "description": "Painter, journeyman",
+      "hourly_rate": 36.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "roofer",
+      "description": "Roofer, journeyman",
+      "hourly_rate": 38.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "sheet_metal_worker",
+      "description": "Sheet metal worker, journeyman",
+      "hourly_rate": 46.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "concrete_finisher",
+      "description": "Concrete finisher",
+      "hourly_rate": 40.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "equipment_operator_heavy",
+      "description": "Equipment operator, heavy",
+      "hourly_rate": 48.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "equipment_operator_light",
+      "description": "Equipment operator, light",
+      "hourly_rate": 38.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "superintendent",
+      "description": "Project superintendent",
+      "hourly_rate": 65.00,
+      "overtime_multiplier": 1.0
+    },
+    {
+      "id": "project_manager",
+      "description": "Project manager",
+      "hourly_rate": 72.00,
+      "overtime_multiplier": 1.0
+    },
+    {
+      "id": "tile_setter",
+      "description": "Tile setter, journeyman",
+      "hourly_rate": 42.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "insulation_worker",
+      "description": "Insulation worker",
+      "hourly_rate": 35.00,
+      "overtime_multiplier": 1.5
+    },
+    {
+      "id": "drywall_finisher",
+      "description": "Drywall finisher",
+      "hourly_rate": 38.00,
+      "overtime_multiplier": 1.5
+    }
+  ]
+}

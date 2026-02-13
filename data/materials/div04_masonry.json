@@ -1,0 +1,77 @@
+{
+  "division": "04",
+  "name": "Masonry",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "cmu_8",
+      "description": "CMU block, 8\" standard",
+      "unit": "ea",
+      "unit_cost": 2.15,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "cmu_12",
+      "description": "CMU block, 12\" standard",
+      "unit": "ea",
+      "unit_cost": 3.40,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "brick_standard",
+      "description": "Face brick, standard, red",
+      "unit": "ea",
+      "unit_cost": 0.85,
+      "waste_factor": 0.06
+    },
+    {
+      "id": "brick_modular",
+      "description": "Face brick, modular",
+      "unit": "ea",
+      "unit_cost": 0.95,
+      "waste_factor": 0.06
+    },
+    {
+      "id": "mortar_type_s",
+      "description": "Mortar, Type S, pre-mixed",
+      "unit": "cy",
+      "unit_cost": 320.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "mortar_type_n",
+      "description": "Mortar, Type N, pre-mixed",
+      "unit": "cy",
+      "unit_cost": 295.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "grout_fine",
+      "description": "Grout, fine aggregate",
+      "unit": "cy",
+      "unit_cost": 180.00,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "wall_tie",
+      "description": "Wall tie, corrugated, 22 ga",
+      "unit": "ea",
+      "unit_cost": 0.35,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "lintel_angle",
+      "description": "Steel lintel angle, 3.5\" x 3.5\" x 1/4\"",
+      "unit": "lf",
+      "unit_cost": 8.50,
+      "waste_factor": 0.02
+    },
+    {
+      "id": "flashing_thru_wall",
+      "description": "Through-wall flashing, rubberized asphalt",
+      "unit": "sf",
+      "unit_cost": 2.75,
+      "waste_factor": 0.10
+    }
+  ]
+}

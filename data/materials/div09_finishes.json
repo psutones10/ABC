@@ -1,0 +1,91 @@
+{
+  "division": "09",
+  "name": "Finishes",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "gypsum_half",
+      "description": "Gypsum board, 1/2\", standard",
+      "unit": "sf",
+      "unit_cost": 0.55,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "gypsum_five_eighth_type_x",
+      "description": "Gypsum board, 5/8\" Type X, fire-rated",
+      "unit": "sf",
+      "unit_cost": 0.72,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "metal_stud_3_5_8",
+      "description": "Metal stud, 3-5/8\", 25 ga",
+      "unit": "lf",
+      "unit_cost": 1.15,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "metal_track_3_5_8",
+      "description": "Metal track, 3-5/8\", 25 ga",
+      "unit": "lf",
+      "unit_cost": 0.95,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "joint_compound",
+      "description": "Joint compound, all purpose, 5-gal",
+      "unit": "ea",
+      "unit_cost": 18.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "paint_interior_latex",
+      "description": "Interior latex paint, eggshell",
+      "unit": "gal",
+      "unit_cost": 38.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "paint_primer",
+      "description": "Primer, PVA, interior",
+      "unit": "gal",
+      "unit_cost": 22.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "ceramic_tile_floor",
+      "description": "Ceramic floor tile, 12x12, standard",
+      "unit": "sf",
+      "unit_cost": 3.50,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "carpet_commercial",
+      "description": "Commercial carpet tile, standard grade",
+      "unit": "sf",
+      "unit_cost": 3.25,
+      "waste_factor": 0.06
+    },
+    {
+      "id": "vct_tile",
+      "description": "Vinyl composition tile (VCT), 12x12",
+      "unit": "sf",
+      "unit_cost": 1.50,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "act_ceiling_2x4",
+      "description": "Acoustical ceiling tile, 2'x4', standard",
+      "unit": "sf",
+      "unit_cost": 2.10,
+      "waste_factor": 0.06
+    },
+    {
+      "id": "ceiling_grid_main",
+      "description": "Ceiling grid, main tee",
+      "unit": "lf",
+      "unit_cost": 1.45,
+      "waste_factor": 0.05
+    }
+  ]
+}

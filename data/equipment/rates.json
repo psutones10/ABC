@@ -1,0 +1,134 @@
+{
+  "updated": "2026-01-01",
+  "note": "Daily rates include fuel and basic maintenance. Operator cost is separate (see labor rates).",
+  "equipment": [
+    {
+      "id": "backhoe_medium",
+      "description": "Backhoe loader, medium (85 HP)",
+      "daily_rate": 450.00,
+      "weekly_rate": 1575.00,
+      "monthly_rate": 4200.00,
+      "mobilization": 350.00
+    },
+    {
+      "id": "excavator_medium",
+      "description": "Hydraulic excavator, medium (20-ton)",
+      "daily_rate": 650.00,
+      "weekly_rate": 2275.00,
+      "monthly_rate": 6500.00,
+      "mobilization": 750.00
+    },
+    {
+      "id": "excavator_mini",
+      "description": "Mini excavator (5-ton)",
+      "daily_rate": 325.00,
+      "weekly_rate": 1140.00,
+      "monthly_rate": 3200.00,
+      "mobilization": 250.00
+    },
+    {
+      "id": "dozer_d6",
+      "description": "Bulldozer, D6 class",
+      "daily_rate": 750.00,
+      "weekly_rate": 2625.00,
+      "monthly_rate": 7500.00,
+      "mobilization": 1000.00
+    },
+    {
+      "id": "skid_steer",
+      "description": "Skid steer loader (60 HP)",
+      "daily_rate": 300.00,
+      "weekly_rate": 1050.00,
+      "monthly_rate": 2800.00,
+      "mobilization": 200.00
+    },
+    {
+      "id": "loader_front_end",
+      "description": "Front-end wheel loader, 2.5 CY",
+      "daily_rate": 550.00,
+      "weekly_rate": 1925.00,
+      "monthly_rate": 5200.00,
+      "mobilization": 500.00
+    },
+    {
+      "id": "crane_25ton",
+      "description": "Crane, hydraulic, 25-ton",
+      "daily_rate": 1200.00,
+      "weekly_rate": 4200.00,
+      "monthly_rate": 12000.00,
+      "mobilization": 1500.00
+    },
+    {
+      "id": "crane_50ton",
+      "description": "Crane, hydraulic, 50-ton",
+      "daily_rate": 1800.00,
+      "weekly_rate": 6300.00,
+      "monthly_rate": 18000.00,
+      "mobilization": 2500.00
+    },
+    {
+      "id": "boom_lift_60",
+      "description": "Boom lift, 60' reach",
+      "daily_rate": 450.00,
+      "weekly_rate": 1350.00,
+      "monthly_rate": 3600.00,
+      "mobilization": 300.00
+    },
+    {
+      "id": "scissor_lift_26",
+      "description": "Scissor lift, 26' platform height",
+      "daily_rate": 175.00,
+      "weekly_rate": 525.00,
+      "monthly_rate": 1400.00,
+      "mobilization": 150.00
+    },
+    {
+      "id": "concrete_pump_truck",
+      "description": "Concrete pump truck, 36m boom",
+      "daily_rate": 1500.00,
+      "weekly_rate": null,
+      "monthly_rate": null,
+      "mobilization": 500.00
+    },
+    {
+      "id": "compactor_roller",
+      "description": "Vibratory roller compactor, 10-ton",
+      "daily_rate": 400.00,
+      "weekly_rate": 1400.00,
+      "monthly_rate": 3800.00,
+      "mobilization": 400.00
+    },
+    {
+      "id": "dump_truck_10cy",
+      "description": "Dump truck, 10 CY",
+      "daily_rate": 500.00,
+      "weekly_rate": 1750.00,
+      "monthly_rate": 4500.00,
+      "mobilization": 0.00
+    },
+    {
+      "id": "forklift_5k",
+      "description": "Forklift, 5,000 lb capacity",
+      "daily_rate": 200.00,
+      "weekly_rate": 700.00,
+      "monthly_rate": 1800.00,
+      "mobilization": 150.00
+    },
+    {
+      "id": "generator_portable_25kw",
+      "description": "Portable generator, 25 kW",
+      "daily_rate": 125.00,
+      "weekly_rate": 440.00,
+      "monthly_rate": 1100.00,
+      "mobilization": 100.00
+    },
+    {
+      "id": "air_compressor_185",
+      "description": "Air compressor, 185 CFM, tow-behind",
+      "daily_rate": 175.00,
+      "weekly_rate": 615.00,
+      "monthly_rate": 1600.00,
+      "mobilization": 100.00
+    }
+  ]
+}

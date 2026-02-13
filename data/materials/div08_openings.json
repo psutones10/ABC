@@ -1,0 +1,77 @@
+{
+  "division": "08",
+  "name": "Openings",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "door_hollow_metal_3068",
+      "description": "Hollow metal door, 3'-0\" x 6'-8\", 18 ga",
+      "unit": "ea",
+      "unit_cost": 350.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "door_wood_flush_3068",
+      "description": "Wood flush door, 3'-0\" x 6'-8\", solid core",
+      "unit": "ea",
+      "unit_cost": 275.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "door_frame_hm_3068",
+      "description": "Hollow metal door frame, 3'-0\" x 6'-8\"",
+      "unit": "ea",
+      "unit_cost": 185.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "door_hardware_commercial",
+      "description": "Commercial door hardware set (lever, closer, hinges)",
+      "unit": "set",
+      "unit_cost": 425.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "window_vinyl_dh_3040",
+      "description": "Vinyl double-hung window, 3'-0\" x 4'-0\"",
+      "unit": "ea",
+      "unit_cost": 320.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "window_aluminum_fixed_4060",
+      "description": "Aluminum fixed window, 4'-0\" x 6'-0\"",
+      "unit": "ea",
+      "unit_cost": 580.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "storefront_system",
+      "description": "Aluminum storefront system, standard",
+      "unit": "sf",
+      "unit_cost": 42.00,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "curtain_wall",
+      "description": "Aluminum curtain wall system",
+      "unit": "sf",
+      "unit_cost": 75.00,
+      "waste_factor": 0.03
+    },
+    {
+      "id": "overhead_door_10x10",
+      "description": "Overhead door, sectional, 10' x 10'",
+      "unit": "ea",
+      "unit_cost": 1850.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "glass_tempered_quarter",
+      "description": "Tempered glass, 1/4\", clear",
+      "unit": "sf",
+      "unit_cost": 12.50,
+      "waste_factor": 0.04
+    }
+  ]
+}

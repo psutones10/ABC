@@ -1,0 +1,63 @@
+{
+  "division": "31",
+  "name": "Earthwork",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "topsoil",
+      "description": "Topsoil, screened",
+      "unit": "cy",
+      "unit_cost": 35.00,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "gravel_base",
+      "description": "Gravel, crushed, 3/4\" base course",
+      "unit": "cy",
+      "unit_cost": 32.00,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "sand_fill",
+      "description": "Sand fill, clean",
+      "unit": "cy",
+      "unit_cost": 25.00,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "structural_fill",
+      "description": "Structural fill, select",
+      "unit": "cy",
+      "unit_cost": 22.00,
+      "waste_factor": 0.10
+    },
+    {
+      "id": "geotextile_fabric",
+      "description": "Geotextile fabric, non-woven, 6 oz",
+      "unit": "sy",
+      "unit_cost": 1.50,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "silt_fence",
+      "description": "Silt fence, 36\" with posts",
+      "unit": "lf",
+      "unit_cost": 3.50,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "erosion_blanket",
+      "description": "Erosion control blanket, straw",
+      "unit": "sy",
+      "unit_cost": 2.25,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "drain_pipe_4_perf",
+      "description": "Perforated drain pipe, 4\", corrugated",
+      "unit": "lf",
+      "unit_cost": 2.00,
+      "waste_factor": 0.05
+    }
+  ]
+}

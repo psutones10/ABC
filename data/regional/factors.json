@@ -1,0 +1,62 @@
+{
+  "updated": "2026-01-01",
+  "note": "Regional cost adjustment factors relative to national average (1.00). Apply to material, labor, and equipment costs separately for accuracy.",
+  "regions": [
+    {
+      "id": "northeast",
+      "name": "Northeast (NY, NJ, CT, MA, PA, etc.)",
+      "material_factor": 1.12,
+      "labor_factor": 1.28,
+      "equipment_factor": 1.08
+    },
+    {
+      "id": "southeast",
+      "name": "Southeast (FL, GA, NC, SC, VA, etc.)",
+      "material_factor": 0.95,
+      "labor_factor": 0.88,
+      "equipment_factor": 0.94
+    },
+    {
+      "id": "midwest",
+      "name": "Midwest (OH, MI, IL, IN, WI, etc.)",
+      "material_factor": 1.00,
+      "labor_factor": 1.05,
+      "equipment_factor": 0.98
+    },
+    {
+      "id": "south_central",
+      "name": "South Central (TX, OK, LA, AR, etc.)",
+      "material_factor": 0.93,
+      "labor_factor": 0.85,
+      "equipment_factor": 0.92
+    },
+    {
+      "id": "mountain",
+      "name": "Mountain (CO, UT, AZ, NM, MT, etc.)",
+      "material_factor": 1.02,
+      "labor_factor": 0.95,
+      "equipment_factor": 1.00
+    },
+    {
+      "id": "pacific",
+      "name": "Pacific (CA, OR, WA)",
+      "material_factor": 1.15,
+      "labor_factor": 1.32,
+      "equipment_factor": 1.10
+    },
+    {
+      "id": "hawaii",
+      "name": "Hawaii",
+      "material_factor": 1.35,
+      "labor_factor": 1.25,
+      "equipment_factor": 1.30
+    },
+    {
+      "id": "alaska",
+      "name": "Alaska",
+      "material_factor": 1.40,
+      "labor_factor": 1.35,
+      "equipment_factor": 1.38
+    }
+  ]
+}

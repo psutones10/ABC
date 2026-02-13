@@ -1,0 +1,77 @@
+{
+  "division": "23",
+  "name": "HVAC",
+  "updated": "2026-01-01",
+  "items": [
+    {
+      "id": "duct_galv_rect_12x12",
+      "description": "Galvanized duct, rectangular, 12\"x12\"",
+      "unit": "lf",
+      "unit_cost": 18.00,
+      "waste_factor": 0.05
+    },
+    {
+      "id": "duct_flex_6",
+      "description": "Flexible duct, insulated, 6\" diameter",
+      "unit": "lf",
+      "unit_cost": 4.50,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "diffuser_supply_2x2",
+      "description": "Supply diffuser, 2'x2', ceiling",
+      "unit": "ea",
+      "unit_cost": 45.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "return_grille_20x20",
+      "description": "Return air grille, 20\"x20\"",
+      "unit": "ea",
+      "unit_cost": 32.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "rtu_5ton",
+      "description": "Rooftop unit, 5-ton, gas/electric",
+      "unit": "ea",
+      "unit_cost": 8500.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "rtu_10ton",
+      "description": "Rooftop unit, 10-ton, gas/electric",
+      "unit": "ea",
+      "unit_cost": 14500.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "split_system_3ton",
+      "description": "Split system, 3-ton, 14 SEER",
+      "unit": "ea",
+      "unit_cost": 4800.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "thermostat_programmable",
+      "description": "Thermostat, programmable, digital",
+      "unit": "ea",
+      "unit_cost": 175.00,
+      "waste_factor": 0.0
+    },
+    {
+      "id": "duct_insulation_1_5",
+      "description": "Duct insulation, fiberglass, 1.5\"",
+      "unit": "sf",
+      "unit_cost": 1.10,
+      "waste_factor": 0.08
+    },
+    {
+      "id": "refrigerant_line_set",
+      "description": "Refrigerant line set, 3/8\" x 3/4\", 25'",
+      "unit": "set",
+      "unit_cost": 165.00,
+      "waste_factor": 0.0
+    }
+  ]
+}
